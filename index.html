@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>50 Receitas Low Carb Descomplicadas</title>
+    <meta
+      name="description"
+      content="Ebook com 50 receitas low carb práticas e saborosas para acelerar seu emagrecimento sem sofrer. Oferta especial por R$ 27."
+    />
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: "#ecfeff",
+                100: "#cffafe",
+                200: "#a5f3fc",
+                300: "#67e8f9",
+                400: "#22d3ee",
+                500: "#06b6d4",
+                600: "#0891b2",
+                700: "#0e7490",
+                800: "#155e75",
+                900: "#164e63",
+              },
+              accent: {
+                500: "#34d399",
+                600: "#10b981",
+                700: "#059669",
+              },
+            },
+            boxShadow: {
+              glow: "0 10px 30px rgba(16,185,129,0.25)",
+            },
+            keyframes: {
+              floaty: {
+                "0%, 100%": { transform: "translateY(0)" },
+                "50%": { transform: "translateY(-6px)" },
+              },
+              fadeUp: {
+                "0%": { opacity: 0, transform: "translateY(16px)" },
+                "100%": { opacity: 1, transform: "translateY(0)" },
+              },
+            },
+            animation: {
+              floaty: "floaty 6s ease-in-out infinite",
+              fadeUp: "fadeUp .6s ease-out both",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .glass {
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+      }
+      .reveal {
+        opacity: 0;
+        transform: translateY(16px);
+        transition: opacity 0.6s ease, transform 0.6s ease;
+      }
+      .reveal.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-slate-950 text-slate-100 selection:bg-accent-600/30 selection:text-white"
+  >
+    <!-- Top Banner -->
+    <div
+      class="w-full bg-gradient-to-r from-accent-600 to-primary-600 text-center text-sm sm:text-base py-2"
+    >
+      <p class="px-4 font-medium">
+        Oferta de lançamento: <span class="font-bold">R$ 27,00</span> por tempo
+        limitado
+      </p>
+    </div>
+
+    <!-- Header -->
+    <header
+      class="sticky top-0 z-40 bg-slate-950/80 glass border-b border-white/5"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between"
+      >
+        <a href="#" class="flex items-center gap-3">
+          <img
+            src="ose-logo.png"
+            alt="O Shape Eterno"
+            class="h-9 w-auto object-contain"
+          />
+          <span class="text-sm uppercase tracking-widest text-slate-300"
+            >O Shape Eterno</span
+          >
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+          <a href="#beneficios" class="hover:text-white">Benefícios</a>
+          <a href="#conteudo" class="hover:text-white">O que tem dentro</a>
+          <a href="#faq" class="hover:text-white">Dúvidas</a>
+        </nav>
+        <a
+          href="#checkout"
+          class="inline-flex items-center gap-2 bg-accent-600 hover:bg-accent-700 text-slate-900 font-semibold px-4 py-2 rounded-xl shadow-glow transition"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-5 w-5"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+          >
+            <path
+              d="M2.25 3a.75.75 0 0 0 0 1.5h1.386c.351 0 .658.242.738.585l2.297 9.89A2.25 2.25 0 0 0 8.86 16.5h7.78a2.25 2.25 0 0 0 2.21-1.77l1.2-5.4A.75.75 0 0 0 19.32 8.9l-1.2 5.4a.75.75 0 0 1-.74.6H8.86a.75.75 0 0 1-.734-.585L6.31 6H20.25a.75.75 0 0 0 0-1.5H5.25a2.25 2.25 0 0 0-2.214-1.8H2.25Z"
+            />
+            <path
+              d="M8.25 20.25a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm9 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"
+            />
+          </svg>
+          Comprar
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div
+        class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary-900/40 via-slate-950 to-slate-950 pointer-events-none"
+      ></div>
+      <div
+        class="max-w-7xl mx-auto px-4 pt-12 pb-20 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div class="reveal">
+          <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight">
+            50 Receitas
+            <span class="text-accent-600">Low Carb</span> Descomplicadas
+          </h1>
+          <p class="mt-4 text-slate-300 text-lg">
+            Emagreça comendo bem: receitas rápidas, saborosas e acessíveis para
+            o dia a dia. Não é sobre passar fome, é sobre escolher melhor.
+          </p>
+          <ul class="mt-6 space-y-3 text-slate-200">
+            <li class="flex items-start gap-3">
+              <span
+                class="mt-1 h-5 w-5 rounded-full bg-accent-600/20 flex items-center justify-center"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-3.5 w-3.5 text-accent-500"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+                  /></svg></span
+              ><span>Ingredientes simples, sem complicação</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span
+                class="mt-1 h-5 w-5 rounded-full bg-accent-600/20 flex items-center justify-center"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-3.5 w-3.5 text-accent-500"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+                  /></svg></span
+              ><span>Receitas pensadas para saciedade e controle da fome</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span
+                class="mt-1 h-5 w-5 rounded-full bg-accent-600/20 flex items-center justify-center"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-3.5 w-3.5 text-accent-500"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+                  /></svg></span
+              ><span
+                >Opções para almoço, jantar, lanches e doces equilibrados</span
+              >
+            </li>
+          </ul>
+          <div
+            class="mt-8 flex flex-col sm:flex-row items-start sm:items-center gap-4"
+          >
+            <a
+              href="https://pay.kiwify.com.br/ki85fkM"
+              class="inline-flex items-center justify-center gap-3 bg-accent-600 hover:bg-accent-700 text-slate-900 font-bold px-6 py-3 rounded-2xl shadow-glow transition"
+            >
+              Quero emagrecer comendo bem!
+            </a>
+          </div>
+        </div>
+        <div class="relative reveal md:pl-10">
+          <div
+            class="absolute -inset-6 bg-gradient-to-br from-primary-600/10 to-accent-600/10 rounded-3xl blur-2xl"
+          ></div>
+          <div
+            class="relative bg-white/5 border border-white/10 rounded-3xl p-4 glass shadow-glow overflow-hidden"
+          >
+            <!-- Ebook mockup-->
+            <img
+              src="ebook-receitas-logo.png"
+              alt="Capa do ebook 50 Receitas Low Carb"
+              class="w-full aspect-[3/4] sm:aspect-[4/5] object-cover object-left-top rounded-2xl animate-floaty"
+            />
+            <div
+              class="mt-4 grid grid-cols-3 gap-3 text-center text-xs text-slate-300"
+            >
+              <div class="bg-white/5 rounded-xl p-3">
+                <div class="text-lg font-extrabold">50</div>
+                <div>Receitas</div>
+              </div>
+              <div class="bg-white/5 rounded-xl p-3">
+                <div class="text-lg font-extrabold">3</div>
+                <div>Seções</div>
+              </div>
+              <div class="bg-white/5 rounded-xl p-3">
+                <div class="text-lg font-extrabold">PDF</div>
+                <div>Download</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section id="beneficios" class="py-16 border-t border-white/5">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-2xl sm:text-3xl font-extrabold">
+          Por que este ebook ajuda no
+          <span class="text-accent-600">emagrecimento?</span>
+        </h2>
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div class="reveal bg-white/5 border border-white/10 rounded-2xl p-6">
+            <h3 class="font-bold text-lg">Baixo em carboidratos refinados</h3>
+            <p class="mt-2 text-slate-300">
+              Receitas que priorizam proteínas, vegetais e gorduras boas para
+              maior saciedade e controle de apetite.
+            </p>
+          </div>
+          <div class="reveal bg-white/5 border border-white/10 rounded-2xl p-6">
+            <h3 class="font-bold text-lg">Prático para rotina corrida</h3>
+            <p class="mt-2 text-slate-300">
+              Modo de preparo simples e rápido, bom para quem quer resultado sem
+              complicar a vida.
+            </p>
+          </div>
+          <div class="reveal bg-white/5 border border-white/10 rounded-2xl p-6">
+            <h3 class="font-bold text-lg">Versátil: almoço, lanche e doce</h3>
+            <p class="mt-2 text-slate-300">
+              Opções para todas as horas, evitando “furos” e mantendo
+              consistência no processo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conteúdo do ebook -->
+    <section id="conteudo" class="py-16 border-t border-white/5">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-2xl sm:text-3xl font-extrabold">
+          O que você vai receber
+        </h2>
+        <p class="mt-3 text-slate-300">
+          Um PDF elegante e fácil de consultar com 50 receitas separadas em três
+          seções:
+        </p>
+
+        <div class="mt-8 grid lg:grid-cols-3 gap-6">
+          <div class="reveal bg-white/5 border border-white/10 rounded-2xl p-6">
+            <h3 class="text-accent-500 font-bold text-lg">Salgados</h3>
+            <ul
+              class="mt-3 space-y-2 text-slate-200 text-sm list-disc list-inside"
+            >
+              <li>Quibe de carne recheado</li>
+              <li>Frango com crosta de amêndoas</li>
+              <li>Abobrinha recheada com carne</li>
+              <li>Panqueca crocante de abobrinha e queijo</li>
+              <li>...e muito mais</li>
+            </ul>
+          </div>
+          <div class="reveal bg-white/5 border border-white/10 rounded-2xl p-6">
+            <h3 class="text-accent-500 font-bold text-lg">Lanches</h3>
+            <ul
+              class="mt-3 space-y-2 text-slate-200 text-sm list-disc list-inside"
+            >
+              <li>Pastel proteico na air fryer</li>
+              <li>Coxinha de frango recheada</li>
+              <li>Pizza de frigideira low carb</li>
+              <li>Pão de queijo low carb</li>
+              <li>...e muito mais</li>
+            </ul>
+          </div>
+          <div class="reveal bg-white/5 border border-white/10 rounded-2xl p-6">
+            <h3 class="text-accent-500 font-bold text-lg">Doces</h3>
+            <ul
+              class="mt-3 space-y-2 text-slate-200 text-sm list-disc list-inside"
+            >
+              <li>Bolo de banana e cacau</li>
+              <li>Mousse de chocolate rápido</li>
+              <li>Sorvete de uva proteico</li>
+              <li>Mousse proteico de cacau e abacate</li>
+              <li>...e muito mais</li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="mt-10 bg-gradient-to-br from-primary-900/40 to-accent-700/10 border border-white/10 rounded-2xl p-6 md:p-8"
+        >
+          <div
+            class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6"
+          >
+            <div>
+              <h3 class="text-xl font-bold">Pronto para começar hoje?</h3>
+              <p class="text-slate-300">
+                Receba o ebook imediatamente após a compra e comece a testar as
+                receitas ainda esta semana.
+              </p>
+            </div>
+            <a
+              href="https://pay.kiwify.com.br/ki85fkM"
+              class="inline-flex items-center justify-center gap-3 bg-accent-600 hover:bg-accent-700 text-slate-900 font-bold px-6 py-3 rounded-2xl shadow-glow transition"
+              >Quero meu ebook por R$ 27</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="py-16 border-t border-white/5">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-2xl sm:text-3xl font-extrabold">
+          Resultados que inspiram
+        </h2>
+        <p class="mt-2 text-slate-400 text-sm">Quem faz as receitas aprova!</p>
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <figure
+            class="reveal bg-white/5 border border-white/10 rounded-2xl p-6"
+          >
+            <blockquote class="text-slate-200">
+              “O que mais gostei é que são ingredientes comuns e receitas que
+              funcionam”
+            </blockquote>
+            <figcaption class="mt-4 text-sm text-slate-400">
+              — Rafaela Pereira
+            </figcaption>
+          </figure>
+          <figure
+            class="reveal bg-white/5 border border-white/10 rounded-2xl p-6"
+          >
+            <blockquote class="text-slate-200">
+              “As receitas de lanche salvaram minha rotina. Algumas já deixo
+              congeladas”
+            </blockquote>
+            <figcaption class="mt-4 text-sm text-slate-400">
+              — Patrícia Fernandes
+            </figcaption>
+          </figure>
+          <figure
+            class="reveal bg-white/5 border border-white/10 rounded-2xl p-6"
+          >
+            <blockquote class="text-slate-200">
+              “Gosto que não são receitas demoradas nem difíceis de fazer”
+            </blockquote>
+            <figcaption class="mt-4 text-sm text-slate-400">
+              — Glória Lima
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-16 border-t border-white/5">
+      <div class="max-w-5xl mx-auto px-4">
+        <h2 class="text-2xl sm:text-3xl font-extrabold">Dúvidas frequentes</h2>
+        <div class="mt-8 space-y-3">
+          <!-- item -->
+          <details
+            class="reveal bg-white/5 border border-white/10 rounded-2xl p-5 group"
+          >
+            <summary
+              class="cursor-pointer list-none flex items-start justify-between gap-4"
+            >
+              <span class="font-semibold">Para quem é este ebook?</span>
+              <span class="transition group-open:rotate-180">▾</span>
+            </summary>
+            <p class="mt-3 text-slate-300">
+              Para quem quer emagrecer comendo de forma mais inteligente:
+              receitas com baixo teor de carboidratos refinados, mais proteínas
+              e fibras, sem complicar a rotina.
+            </p>
+          </details>
+          <details
+            class="reveal bg-white/5 border border-white/10 rounded-2xl p-5 group"
+          >
+            <summary
+              class="cursor-pointer list-none flex items-start justify-between gap-4"
+            >
+              <span class="font-semibold">Os ingredientes são caros?</span>
+              <span class="transition group-open:rotate-180">▾</span>
+            </summary>
+            <p class="mt-3 text-slate-300">
+              Não. O foco é usar ingredientes acessíveis que você encontra no
+              mercado perto de casa.
+            </p>
+          </details>
+          <details
+            class="reveal bg-white/5 border border-white/10 rounded-2xl p-5 group"
+          >
+            <summary
+              class="cursor-pointer list-none flex items-start justify-between gap-4"
+            >
+              <span class="font-semibold"
+                >Recebo quanto tempo depois de pagar?</span
+              >
+              <span class="transition group-open:rotate-180">▾</span>
+            </summary>
+            <p class="mt-3 text-slate-300">
+              Imediatamente. O arquivo PDF é liberado assim que o pagamento é
+              confirmado pela Kiwify e o acesso a ele será também dentro da
+              Kiwify.
+            </p>
+          </details>
+          <details
+            class="reveal bg-white/5 border border-white/10 rounded-2xl p-5 group"
+          >
+            <summary
+              class="cursor-pointer list-none flex items-start justify-between gap-4"
+            >
+              <span class="font-semibold">Posso usar air fryer?</span>
+              <span class="transition group-open:rotate-180">▾</span>
+            </summary>
+            <p class="mt-3 text-slate-300">
+              Sim! Várias receitas ficam ótimas na air fryer, o que facilita
+              muito a rotina.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Checkout -->
+    <section id="checkout" class="py-16 border-t border-white/5">
+      <div class="max-w-4xl mx-auto px-4">
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-6 md:p-10">
+          <div
+            class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6"
+          >
+            <div>
+              <h3 class="text-2xl font-extrabold">
+                Leve agora por <span class="text-accent-500">R$ 27,00</span>
+              </h3>
+            </div>
+            <!-- link da Kiwify-->
+            <a
+              href="https://pay.kiwify.com.br/ki85fkM"
+              class="inline-flex items-center justify-center gap-3 bg-accent-600 hover:bg-accent-700 text-slate-900 font-bold px-8 py-4 rounded-2xl shadow-glow transition min-w-[240px] text-center"
+            >
+              Finalizar compra
+            </a>
+          </div>
+          <div class="mt-6 grid sm:grid-cols-3 gap-4 text-sm text-slate-300">
+            <div class="flex items-center gap-2">
+              <span class="h-2.5 w-2.5 rounded-full bg-accent-600"></span>
+              Entrega digital imediata
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="h-2.5 w-2.5 rounded-full bg-accent-600"></span>
+              Pagamento seguro
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="h-2.5 w-2.5 rounded-full bg-accent-600"></span>
+              Garantia de 7 dias
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky CTA -->
+    <div
+      id="stickyBar"
+      class="fixed bottom-3 inset-x-3 md:inset-x-auto md:right-6 md:left-auto md:bottom-6 md:w-auto z-50 hidden"
+    >
+      <div
+        class="glass bg-slate-900/80 border border-white/10 rounded-2xl p-3 shadow-glow flex items-center gap-4"
+      >
+        <span class="text-sm text-slate-200"
+          >Oferta ativa: <strong class="text-white">R$ 27,00</strong></span
+        >
+        <a
+          href="https://pay.kiwify.com.br/ki85fkM"
+          class="inline-flex items-center justify-center gap-2 bg-accent-600 hover:bg-accent-700 text-slate-900 font-bold px-4 py-2 rounded-xl transition"
+          >Comprar agora</a
+        >
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5">
+      <div class="max-w-7xl mx-auto px-4 text-sm text-slate-400">
+        <div
+          class="flex flex-col items-center justify-center gap-4 text-center"
+        >
+          <p>© <span id="year"></span> Todos os direitos reservados.</p>
+          <nav class="flex items-center justify-center gap-6">
+            <a
+              href="https://instagram.com/oshapeeterno"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram @oshapeeterno"
+              class="hover:text-slate-200"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="h-6 w-6"
+                aria-hidden="true"
+                focusable="false"
+                vector-effect="non-scaling-stroke"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="5" ry="5"></rect>
+                <circle cx="12" cy="12" r="3.5"></circle>
+                <circle cx="17.5" cy="6.5" r="1"></circle>
+              </svg>
+            </a>
+            <a
+              href="https://www.tiktok.com/@oshapeeterno"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok @oshapeeterno"
+              class="hover:text-slate-200"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                class="h-6 w-6"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  fill="currentColor"
+                  d="M12 2h3c.3 2.3 1.7 3.8 4 4v3c-1.6 0-3.1-.5-4.3-1.4v6.9c0 3-2.4 5.5-5.5 5.5S3.7 17.5 3.7 14.4c0-3 2.5-5.5 5.5-5.5.5 0 1 .1 1.5.2v3a2.5 2.5 0 1 0 1.5 2.3V2z"
+                />
+              </svg>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JSON-LD Product Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org/",
+        "@type": "Product",
+        "name": "50 Receitas Low Carb Descomplicadas (Ebook)",
+        "description": "Ebook com 50 receitas low carb práticas para emagrecimento, com opções de salgados, lanches e doces.",
+        "image": ["assets/capa-ebook.jpg"],
+        "brand": { "@type": "Brand", "name": "O Shape Eterno" },
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "BRL",
+          "price": "27.00",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    </script>
+
+    <!-- Interações JS -->
+    <script>
+      // Smooth scroll para âncoras
+      document.querySelectorAll('a[href^="#"]').forEach((a) => {
+        a.addEventListener("click", (e) => {
+          const id = a.getAttribute("href");
+          if (id.length > 1) {
+            e.preventDefault();
+            document
+              .querySelector(id)
+              ?.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      // Revelar elementos ao rolar
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+              io.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+      // Sticky CTA após rolar 600px
+      const sticky = document.getElementById("stickyBar");
+      const toggleSticky = () => {
+        if (window.scrollY > 600) sticky.classList.remove("hidden");
+        else sticky.classList.add("hidden");
+      };
+      window.addEventListener("scroll", toggleSticky);
+
+      // Ano automático
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
